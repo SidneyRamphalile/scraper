@@ -8,7 +8,31 @@
     <title>Document</title>
 </head>
 <body>
-    <table class="table">
+
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12 m-5">
+                <h1>Link Collector</h1>
+            </div>
+        </div>
+        <div class="row m-5">
+            <div class="col-md-4">
+                <form method="post" action="/">
+                    {% csrf_token %}
+                    <input class="form-control" type="text" id="site" name="site" placeholder="Enter website URL" required>
+                </div>
+                <div class="col-md-1">
+                    <button type="submit" class="btn btn-primary">Scrape</button>
+                </div>
+                </form>
+                <div class="col-md-7">
+                    <a class="btn btn-warning" href="/delete">Delete</a>
+                </div>
+            
+        </div>
+        <div class="row">
+            <div class="col-md-8">
+                  <table class="table">
   <thead class="thead-dark">
     <tr>
       <th scope="col">ID</th>
@@ -26,5 +50,10 @@
     {% endfor %}
   </tbody>
 </table>
+            </div>
+        </div>
+    </div>
+
+  
 </body>
 </html>
